@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Finance Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💰 Student Finance Manager</h1>
+    <p>Track spending, save money, and reach your goals!</p>
+  </header>
+  <nav>
+  <a href="index.html">🏠 Dashboard</a> | 
+  <a href="add-expense.html">➕ Add Expense</a>
+  <a href="goals.html">🎯 Goals & Budgets</a>
+  <a href="alerts.html">🚨 Alerts</a>
+</nav>
+
+
+  <div class="container">
+    <div class="card">
+  <h3>Spending by Category 📊</h3>
+  <div style="display: flex; gap: 15px; margin-top: 15px;">
+    <div style="background:#4f46e5; height:80px; width:50px; border-radius:6px;"></div>
+    <div style="background:#6366f1; height:50px; width:50px; border-radius:6px;"></div>
+    <div style="background:#a5b4fc; height:70px; width:50px; border-radius:6px;"></div>
+    <div style="background:#c7d2fe; height:40px; width:50px; border-radius:6px;"></div>
+  </div>
+  <p style="font-size:14px; margin-top:10px;">Food | Travel | Shopping | Other</p>
+</div>
+
+    <div class="card">
+      <h2>Total Spending This Month: ₹3,200</h2>
+      <p>Predicted spending: ₹4,000 (within budget ✅)</p>
+    </div>
+
+    <div class="card">
+      <h3>Food Budget: ₹2,500 / ₹3,000</h3>
+      <div class="progress-bar">
+        <div class="progress" style="width: 83%;"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Goal: Save ₹5,000 for Laptop</h3>
+      <p>Progress: ₹1,200 saved</p>
+      <div class="progress-bar">
+        <div class="progress" style="width: 25%;"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Alerts 🚨</h3>
+      <ul>
+        <li>⚠️ Food budget reached 80%.</li>
+        <li>✅ You’re on track to save ₹500 this week.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
+<link rel="stylesheet" href="style.css">

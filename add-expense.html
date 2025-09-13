@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Expense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>➕ Add New Expense</h1>
+    <p>Record your spending easily!</p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Dashboard</a> | 
+    <a href="add-expense.html">➕ Add Expense</a>.
+     <a href="goals.html">🎯 Goals & Budgets</a>
+     <a href="alerts.html">🚨 Alerts</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <form>
+        <label>Description:</label><br>
+        <input type="text" placeholder="e.g. Lunch at canteen"><br><br>
+
+        <label>Amount (₹):</label><br>
+        <input type="number" placeholder="e.g. 120"><br><br>
+
+        <label>Category:</label><br>
+        <select>
+          <option>Food</option>
+          <option>Travel</option>
+          <option>Entertainment</option>
+          <option>Shopping</option>
+          <option>Other</option>
+        </select><br><br>
+
+        <button type="submit">Save Expense</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

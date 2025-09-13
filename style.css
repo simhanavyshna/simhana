@@ -1,0 +1,105 @@
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f8fafc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-bottom: 4px solid #4338ca;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+  background: #eef2ff;
+  padding: 12px;
+  text-align: center;
+  border-bottom: 2px solid #c7d2fe;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #4f46e5;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #1e1b4b;
+}
+
+/* Container & Cards */
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.1);
+}
+
+/* Progress Bars */
+.progress-bar {
+  background: #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress {
+  background: linear-gradient(90deg, #4f46e5, #6366f1);
+  height: 16px;
+  transition: width 0.5s;
+}
+
+/* Forms */
+form {
+  font-size: 16px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #3730a3;
+}
